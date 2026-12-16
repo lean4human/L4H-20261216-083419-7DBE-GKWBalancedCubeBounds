@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The empty set has exactly one partition, which fits the bound.",
+      "clause": "subcube-9",
+      "conclusion": "Both counts are at most the printed products.",
+      "definitions": "Parity is the parity of the sum of the coordinates.",
+      "dependencies": "Uses binomial coefficients and natural powers.",
+      "hypotheses": "The set has the same number of vertices in both parity classes.",
+      "nonvacuity": "A single edge is a balanced set with one vertex of each parity.",
+      "quantifiers": "All positive dimensions, balanced sets and singleton numbers are covered.",
+      "scope_and_credit": "The credit to Guo, Kuang and Wang matches the edition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1ee4632eb3784ed0b7e8476adc51d0ebe7784683f90e081afb4c7ef027848fd8",
+  "repository": "lean4human/L4H-20261216-083419-7DBE-GKWBalancedCubeBounds",
+  "reviewer_operation": "site-review-HHLteDmM45ZDvy0ekceAUZBNU-QH4rlXiYnD72q0s9c",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The lemma has two bounds. The target states the first for every vertex set with equally many vertices of each parity and the second for partitions of the whole cube with a prescribed number of singletons of each parity, both with the printed right sides.",
+  "source_digest": "f3b7b821fbb84300312c0fa1dbc51055147973931a74d09279615b907e8f3b62",
+  "target_id": "proposition"
+}
