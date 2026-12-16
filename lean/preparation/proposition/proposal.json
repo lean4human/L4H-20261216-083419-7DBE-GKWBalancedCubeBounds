@@ -1,0 +1,77 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Lemma 3.1 . Let A\\subseteq V(Q_{d}) be a balanced subset with b vertices of each parity. Then R_{d}(A)\\leq d^{b} . Furthermore, if Z_{d,t} counts partitions in \\mathcal{P}_{\\{0,1,2\\}}(d) with t singletons of each parity, then Z_{d,t}\\leq\\binom{n}{t}d^{n-t}. (3.1)",
+      "id": "subcube-9",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ d : ℕ, 1 ≤ d →\n    (∀ (A : Set (GKWPoint 2 d)) (b : ℕ), gkwBalanced A b →\n      (gkwPartitions 2 d {1,2} A).ncard ≤ d^b) ∧\n    ∀ t : ℕ, t ≤ 2^(d-1) →\n      {P ∈ gkwPartitions 2 d {0,1,2} Set.univ |\n        gkwBalanced {v | {v} ∈ P} t}.ncard ≤\n      Nat.choose (2^(d-1)) t * d^(2^(d-1)-t)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-0bdc4f54f2a7e39f6a390ebd7243339d309375ce",
+  "reading": {
+    "en": {
+      "contribution": "Elementary bounds for balanced cube partitions.",
+      "credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+      "motivation": "This controls small residual sets.",
+      "statement": "For $d\\ge1$, a subset with $b$ vertices of each parity admits at most $d^b$ partitions into edges and squares. For $0\\le t\\le n$, the whole cube has at most $\\binom nt d^{n-t}$ partitions into singletons, edges and squares with $t$ singleton vertices of each parity.",
+      "title": "Elementary bounds for balanced cube partitions"
+    },
+    "zh": {
+      "contribution": "平衡顶点集上的划分初等界。",
+      "credit": "Guo、Kuang 和 Wang 在原文中给出了证明。",
+      "motivation": "该界控制较小的剩余顶点集。",
+      "statement": "当 $d\\ge1$，每种奇偶性各有 $b$ 个顶点的子集至多有 $d^b$ 种边和正方形划分。若 $0\\le t\\le n$，整个立方体中每种奇偶性各有 $t$ 个单点的单点、边和正方形划分至多有 $\\binom nt d^{n-t}$ 种。",
+      "title": "平衡顶点集上的划分初等界"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-083419-7DBE-GKWBalancedCubeBounds",
+  "review_scope": {
+    "boundary_cases": "The empty set admits the empty partition.",
+    "correspondence": {
+      "conclusion": "For $d\\ge1$, a subset with $b$ vertices of each parity admits at most $d^b$ partitions into edges and squares. For $0\\le t\\le n$, the whole cube has at most $\\binom nt d^{n-t}$ partitions into singletons, edges and squares with $t$ singleton vertices of each parity.",
+      "correspondence": "The parity predicate counts both classes separately and the second estimate retains the prescribed singleton count.",
+      "definitions": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. Parity means parity of the coordinate sum.",
+      "hypotheses": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. Parity means parity of the coordinate sum.",
+      "reviewer": "site-review-HHLteDmM45ZDvy0ekceAUZBNU-QH4rlXiYnD72q0s9c",
+      "scope": "p. 8, Lemma 3.1",
+      "source_statement": "Lemma 3.1 . Let A\\subseteq V(Q_{d}) be a balanced subset with b vertices of each parity. Then R_{d}(A)\\leq d^{b} . Furthermore, if Z_{d,t} counts partitions in \\mathcal{P}_{\\{0,1,2\\}}(d) with t singletons of each parity, then Z_{d,t}\\leq\\binom{n}{t}d^{n-t}. (3.1)"
+    },
+    "dependencies": "Mathlib, finite sets and real arithmetic. All paper-specific definitions appear above the target.",
+    "domains": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. Parity means parity of the coordinate sum.",
+    "nonvacuity": "One edge has one vertex of each parity.",
+    "preparer": "site-publication-0bdc4f54f2a7e39f6a390ebd7243339d309375ce",
+    "reviewer": "site-review-HHLteDmM45ZDvy0ekceAUZBNU-QH4rlXiYnD72q0s9c",
+    "source_sha256": "f3b7b821fbb84300312c0fa1dbc51055147973931a74d09279615b907e8f3b62",
+    "target_digest": "43a002380b328c997c78a5857673cc048d4423b5da280f2edac95f84890920a0"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Manting Guo",
+      "Peiru Kuang",
+      "Yan Wang"
+    ],
+    "locator": "p. 8, Lemma 3.1",
+    "path": "README.md",
+    "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+    "revision": "0bdc4f54f2a7e39f6a390ebd7243339d309375ce",
+    "sha256": "f3b7b821fbb84300312c0fa1dbc51055147973931a74d09279615b907e8f3b62"
+  },
+  "source_digest": "f3b7b821fbb84300312c0fa1dbc51055147973931a74d09279615b907e8f3b62",
+  "sources": {
+    "README.md": {
+      "sha256": "f3b7b821fbb84300312c0fa1dbc51055147973931a74d09279615b907e8f3b62"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen Filter Topology\nopen scoped Classical\n\nabbrev GKWPoint (q d : ℕ) := Fin d → Fin q\n\ndef gkwCube {q d : ℕ} (B : Set (GKWPoint q d)) (r : ℕ) : Prop :=\n  ∃ (S : Finset (Fin d)) (a : GKWPoint q d),\n    S.card = r ∧ B = {x | ∀ i, i ∉ S → x i = a i}\n\ndef gkwPartitions (q d : ℕ) (D : Set ℕ) (A : Set (GKWPoint q d)) :=\n  {P : Set (Set (GKWPoint q d)) |\n    (∀ B ∈ P, ∃ r ∈ D, gkwCube B r) ∧\n    P.Pairwise Disjoint ∧ ⋃₀ P = A}\n\nnoncomputable def gkwF (q d : ℕ) (D : Set ℕ) : ℝ :=\n  (gkwPartitions q d D Set.univ).ncard\n\nnoncomputable def gkwN (d : ℕ) : ℝ := (2 : ℝ)^(d-1)\nnoncomputable def gkwP : ℝ := Real.sqrt 3 - 1\nnoncomputable def gkwAlpha : ℝ := (1 - gkwP) / 2\nnoncomputable def gkwGamma : ℝ := -Real.log gkwP - gkwAlpha\nnoncomputable def gkwCount {q d : ℕ} (P : Set (Set (GKWPoint q d))) (r : ℕ) :=\n  {B ∈ P | gkwCube B r}.ncard\n\nnoncomputable def gkwCovered {q d : ℕ} (P : Set (Set (GKWPoint q d))) (I : Set ℕ) :=\n  {v | ∃ B ∈ P, v ∈ B ∧ ∃ r ∈ I, gkwCube B r}.ncard\n\nnoncomputable def gkwProb {q d : ℕ} (D : Set ℕ)\n    (E : Set (Set (GKWPoint q d)) → Prop) : ℝ :=\n  ({P ∈ gkwPartitions q d D Set.univ | E P}.ncard : ℝ) / gkwF q d D\n\ndef gkwSide {d : ℕ} (v : GKWPoint 2 d) : ℕ :=\n  (∑ i, (v i).val) % 2\n\ndef gkwBalanced {d : ℕ} (A : Set (GKWPoint 2 d)) (b : ℕ) : Prop :=\n  ∀ j : ℕ, j < 2 → {v ∈ A | gkwSide v = j}.ncard = b\n\nnoncomputable def gkwPsi (q x : ℝ) : ℝ :=\n  Real.log (1 + q/2)/2 - x - (1-2*x)/2 * Real.log (1-2*x) - x * Real.log q\n\ndef wishpool_target_prop : Prop :=\n  ∀ d : ℕ, 1 ≤ d →\n    (∀ (A : Set (GKWPoint 2 d)) (b : ℕ), gkwBalanced A b →\n      (gkwPartitions 2 d {1,2} A).ncard ≤ d^b) ∧\n    ∀ t : ℕ, t ≤ 2^(d-1) →\n      {P ∈ gkwPartitions 2 d {0,1,2} Set.univ |\n        gkwBalanced {v | {v} ∈ P} t}.ncard ≤\n      Nat.choose (2^(d-1)) t * d^(2^(d-1)-t)\n",
+    "state": "preparing",
+    "target_digest": "43a002380b328c997c78a5857673cc048d4423b5da280f2edac95f84890920a0"
+  },
+  "target_id": "proposition"
+}
