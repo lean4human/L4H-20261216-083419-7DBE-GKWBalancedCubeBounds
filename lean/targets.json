@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-083419-7DBE-GKWBalancedCubeBounds",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "43a002380b328c997c78a5857673cc048d4423b5da280f2edac95f84890920a0",
+      "source": {
+        "revision": "0bdc4f54f2a7e39f6a390ebd7243339d309375ce",
+        "path": "README.md",
+        "sha256": "f3b7b821fbb84300312c0fa1dbc51055147973931a74d09279615b907e8f3b62",
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 8, Lemma 3.1",
+        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $d\\ge1$, a subset with $b$ vertices of each parity admits at most $d^b$ partitions into edges and squares. For $0\\le t\\le n$, the whole cube has at most $\\binom nt d^{n-t}$ partitions into singletons, edges and squares with $t$ singleton vertices of each parity.",
+          "title": "Elementary bounds for balanced cube partitions",
+          "value": "This controls small residual sets."
+        },
+        "zh": {
+          "statement": "当 $d\\ge1$，每种奇偶性各有 $b$ 个顶点的子集至多有 $d^b$ 种边和正方形划分。若 $0\\le t\\le n$，整个立方体中每种奇偶性各有 $t$ 个单点的单点、边和正方形划分至多有 $\\binom nt d^{n-t}$ 种。",
+          "title": "平衡顶点集上的划分初等界",
+          "value": "该界控制较小的剩余顶点集。"
+        }
+      }
+    }
+  }
 }
