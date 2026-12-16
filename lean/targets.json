@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "43a002380b328c997c78a5857673cc048d4423b5da280f2edac95f84890920a0",
-      "source": {
-        "revision": "0bdc4f54f2a7e39f6a390ebd7243339d309375ce",
-        "path": "README.md",
-        "sha256": "f3b7b821fbb84300312c0fa1dbc51055147973931a74d09279615b907e8f3b62",
-        "authors": [
-          "Manting Guo",
-          "Peiru Kuang",
-          "Yan Wang"
-        ],
-        "locator": "p. 8, Lemma 3.1",
-        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition."
-      },
       "reading": {
         "en": {
           "statement": "For $d\\ge1$, a subset with $b$ vertices of each parity admits at most $d^b$ partitions into edges and squares. For $0\\le t\\le n$, the whole cube has at most $\\binom nt d^{n-t}$ partitions into singletons, edges and squares with $t$ singleton vertices of each parity.",
@@ -37,7 +23,45 @@
           "title": "平衡顶点集上的划分初等界",
           "value": "该界控制较小的剩余顶点集。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The empty set admits the empty partition.",
+        "correspondence": {
+          "conclusion": "For $d\\ge1$, a subset with $b$ vertices of each parity admits at most $d^b$ partitions into edges and squares. For $0\\le t\\le n$, the whole cube has at most $\\binom nt d^{n-t}$ partitions into singletons, edges and squares with $t$ singleton vertices of each parity.",
+          "correspondence": "The parity predicate counts both classes separately and the second estimate retains the prescribed singleton count.",
+          "definitions": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. Parity means parity of the coordinate sum.",
+          "hypotheses": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. Parity means parity of the coordinate sum.",
+          "reviewer": "site-review-HHLteDmM45ZDvy0ekceAUZBNU-QH4rlXiYnD72q0s9c",
+          "scope": "p. 8, Lemma 3.1",
+          "source_statement": "Lemma 3.1 . Let A\\subseteq V(Q_{d}) be a balanced subset with b vertices of each parity. Then R_{d}(A)\\leq d^{b} . Furthermore, if Z_{d,t} counts partitions in \\mathcal{P}_{\\{0,1,2\\}}(d) with t singletons of each parity, then Z_{d,t}\\leq\\binom{n}{t}d^{n-t}. (3.1)"
+        },
+        "dependencies": "Mathlib, finite sets and real arithmetic. All paper-specific definitions appear above the target.",
+        "domains": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. Parity means parity of the coordinate sum.",
+        "evidence": {
+          "audit_sha256": "a35b13e69bf1cca0f1665294674059f36136d06bb2315f9c4ec26cbad1d65c83",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1ee4632eb3784ed0b7e8476adc51d0ebe7784683f90e081afb4c7ef027848fd8"
+        },
+        "nonvacuity": "One edge has one vertex of each parity.",
+        "preparer": "site-publication-0bdc4f54f2a7e39f6a390ebd7243339d309375ce",
+        "reviewer": "site-review-HHLteDmM45ZDvy0ekceAUZBNU-QH4rlXiYnD72q0s9c",
+        "source_sha256": "f3b7b821fbb84300312c0fa1dbc51055147973931a74d09279615b907e8f3b62",
+        "target_digest": "43a002380b328c997c78a5857673cc048d4423b5da280f2edac95f84890920a0"
+      },
+      "source": {
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 8, Lemma 3.1",
+        "path": "README.md",
+        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+        "revision": "0bdc4f54f2a7e39f6a390ebd7243339d309375ce",
+        "sha256": "f3b7b821fbb84300312c0fa1dbc51055147973931a74d09279615b907e8f3b62"
+      },
+      "state": "ready",
+      "target_digest": "43a002380b328c997c78a5857673cc048d4423b5da280f2edac95f84890920a0"
     }
   }
 }
